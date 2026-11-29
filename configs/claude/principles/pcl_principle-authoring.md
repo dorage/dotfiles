@@ -27,7 +27,7 @@
 
 ### 목록 갱신
 
-- **MUST** 원칙을 새로 쓰면 `principles/PRINCIPLE.md` 의 목록에 `- **{principle_name}**: summary` 한 줄을 더한다
+- **MUST** 원칙을 새로 쓰면 `principles/PRINCIPLE.md` 의 목록에 `- [[pcl_{principle_name}]]: summary` 한 줄을 더한다
 - **MUST** `summary` 는 한 줄로 쓰고, 무엇을 정하는 원칙인지와 언제 읽는지를 담는다
 - **MUST** `summary` 의 읽는 때는 원칙 문서의 `쓰는 때` 절과 어긋나지 않게 쓴다
 - **MUST** 원칙의 이름이나 `쓰는 때` 를 바꾸거나 원칙을 지우면, 같은 변경에서 `PRINCIPLE.md` 의 그 줄과 CLAUDE.md 의 그 규칙도 고치거나 지운다
