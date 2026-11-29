@@ -6,39 +6,26 @@
 - **MUST** 기술용어 제외, 일상에서 사용하는 언어 사용
 - **MUST** 모든 문장은 자기완결적
 
+## 원칙 문서
+
+- **MUST** `[[principle_name]]` 은 `~/.claude/principles/{principle_name}.md` 를 가리킴
+- **MUST** 위키링크가 달린 규칙에 해당하는 일을 하면, 그 일을 시작하기 전에 위키링크가 가리키는 원칙 문서를 읽고 적용. 단, 같은 세션에서 이미 읽었으면 다시 읽지 않음
+- **MUST NOT** 해당하는 규칙이 없는 원칙 문서를 미리 읽기
+- **MUST** 원칙 문서를 새로 쓰거나, 고치거나, 지우는 경우, 시작하기 전에 [[principle-authoring]] 을 읽고 따릅니다.
+
+## 규칙 작성
+
+- **MUST** CLAUDE.md, principle(원칙), skill, plugin, rule 을 쓰거나 고치는 경우, 시작하기 전에 [[rfc-2119-keywords]] 를 읽고 따릅니다.
+
+## 형상관리
+
+- **MUST** 깃으로 관리되는 디렉터리에서 조사하거나 작업하는 경우, 시작하기 전에 [[git-workflow]] 를 읽고 따릅니다.
+
 ## 도구 사용
 
 - **MUST** python3 pip 대신 uv, uvx 사용
 - **MUST** bun 대신 nodejs, tsx 사용
 - **MUST** shell script 작성시 명시적 지시 없다면 tsx 사용
-
-## 형상관리
-
-### 기본
-
-- **MUST** git 리포지토리에 적용한다.
-- **MUST**: 조사/작업 전 `git fetch` 후 HEAD가 origin/main 기준 뒤처졌는지 확인하고, `git pull`로 갱신
-- **MUST** 조사/작업 환경을 격리하기 위해 항시 worktree 사용
-- **MUST** 컨벤션·wiki 문서·스펙은 `origin/main` 에서 읽기
-
-### PR
-- **MUST** 이슈를 토대로 작업시 PR에 이슈번호 추가
-- **MUST** 계획이 완료되면, 빈 커밋으로 draft PR 생성 후 작업
-- **MUST** PR title은 작업을 설명하는 간결한 한국어로 작성
-
-### 브랜치
-
-- **MUST** 브랜치 네이밍 컨벤션 `<type>/<short-description>` 사용 (예시, `feat/m200-period-routes`, `fix/28-fcm-ios-sound`)
-- **MUST** worktree 디렉터리는 `./.worktrees` 를 사용
-- **MUST** `type` 은 conventional commit type 사용
-- **MUST** `description` 은 영어/숫자/- 만 사용, 50자 이내로 명확하게 작성
-
-### 커밋
-
-- **MUST** conventional commit 사용 (`<type>:<message>` (일반) `<type>(<package_name>):<message>` (모노레포))
-- **SHOULD** 원자적(하나의 논리적 변경)으로 커밋. 단, 복잡한 변경의 커밋 분할은 허용
-- **MUST** 커밋 메시지는 작업 이유를 작성
-- **MUST** `message` 은 한국어/숫자/- 만 사용, 50자 이내로 명확하게 작성
 
 ## 작업 방식
 
