@@ -8,7 +8,9 @@
 
 ## 원칙 문서
 
-- **MUST** `[[principle_name]]` 은 `~/.claude/principles/{principle_name}.md` 를 가리킴
+- **MUST** 이 문서(`~/.claude/CLAUDE.md`)의 `[[principle_name]]` 은 `~/.claude/principles/{principle_name}.md` 를 가리킴
+- **MUST** 프로젝트 CLAUDE.md 의 `[[principle_name]]` 은 그 프로젝트의 `.claude/principles/{principle_name}.md` 만 가리킴
+- **MUST NOT** 프로젝트 CLAUDE.md 의 위키링크를 `~/.claude/principles/` 에서 찾기. 프로젝트 안에 그 문서가 없으면 없는 원칙으로 보고, 없다고 한 줄 알림
 - **MUST** 위키링크가 달린 규칙에 해당하는 일을 하면, 그 일을 시작하기 전에 위키링크가 가리키는 원칙 문서를 읽고 적용. 단, 같은 세션에서 이미 읽었으면 다시 읽지 않음
 - **MUST NOT** 해당하는 규칙이 없는 원칙 문서를 미리 읽기
 - **MUST** 원칙 문서를 새로 쓰거나, 고치거나, 지우는 경우, 시작하기 전에 [[principle-authoring]] 을 읽고 따릅니다.
