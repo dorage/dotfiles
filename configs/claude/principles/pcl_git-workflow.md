@@ -4,8 +4,8 @@
 
 ### 기본
 
-- **MUST** 조사/작업 전 `git fetch` 후 HEAD가 origin/main 기준 뒤처졌는지 확인하고, `git pull`로 갱신
-- **MUST** 조사/작업 환경을 격리하기 위해 항시 worktree 사용
+- **MUST** 조사/작업 전 `git fetch` 후 HEAD가 origin/main 기준 뒤처졌는지 확인하고, 뒤처졌으면 `origin/main` 의 내용을 기준으로 삼음
+- **MUST** 파일을 바꾸는 작업은 `origin/main` 에서 만든 worktree 에서 함. 단, 읽기만 하는 조사는 worktree 없이 함
 - **MUST** 컨벤션·wiki 문서·스펙은 `origin/main` 에서 읽기
 
 ### PR
