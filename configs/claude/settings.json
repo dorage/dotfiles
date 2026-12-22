@@ -7,9 +7,8 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "opus[1m]",
+  "model": "opus",
   "availableModels": [
-    "fable",
     "opus",
     "sonnet"
   ],
@@ -57,7 +56,9 @@
     "gnothi@dotfiles": true,
     "wt@dotfiles": true,
     "sdd@product-skills": true,
-    "humanize-korean@im-not-ai": true
+    "humanize-korean@im-not-ai": true,
+    "report@product-skills": true,
+    "product@product-skills": true
   },
   "extraKnownMarketplaces": {
     "dotfiles": {
@@ -84,14 +85,13 @@
   "promptSuggestionEnabled": false,
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
-  "theme": "dark-ansi",
+  "theme": "dark",
   "editorMode": "vim",
   "verbose": true,
   "preferredNotifChannel": "kitty",
   "autoCompactEnabled": false,
   "agentPushNotifEnabled": false,
   "skipAutoPermissionPrompt": true,
-  "advisorModel": "fable",
   "autoMode": {
     "environment": [
       "### Org-wide",
