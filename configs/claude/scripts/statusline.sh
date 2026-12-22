@@ -27,6 +27,7 @@ cwd=$(echo "$input" | jq -r '.workspace.current_dir // empty')
 [ -z "$cwd" ] && cwd=$(pwd)
 ctx_used=$(echo "$input" | jq -r '.context_window.total_input_tokens // 0')
 ctx_size=$(echo "$input" | jq -r '.context_window.context_window_size // 0')
+effort=$(echo "$input" | jq -r '.effort.level // empty')
 
 # ---- colors (zellij "neon" theme hex colors, same as ~/.p10k.zsh) ----
 c_reset="\033[0m"
@@ -87,4 +88,8 @@ else
   ctx_display="${c_model}$(fmt_tokens "$ctx_used")${c_reset}"
 fi
 
-printf "${dir_display}${git_display}  ${c_meta}\xe2\x80\xba${c_reset} ${c_model}${model}${c_reset}  ${c_meta}\xe2\x80\xba${c_reset} ${ctx_display}\n"
+# ---- effort level (absent when the model has no reasoning effort) ----
+effort_display=""
+[ -n "$effort" ] && effort_display=" ${c_meta}${effort}${c_reset}"
+
+printf "${dir_display}${git_display}  ${c_meta}\xe2\x80\xba${c_reset} ${c_model}${model}${c_reset}${effort_display}  ${c_meta}\xe2\x80\xba${c_reset} ${ctx_display}\n"
